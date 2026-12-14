@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **RLSClamp**: VS Code / Open VSX extension and local MCP server
-Publisher: VibeShield (`vibeshield-sec`)
-Last updated: December 12, 2026
+Publisher: RLSClamp (vibeshield-sec)
+Last updated: December 14, 2026
 
 ## Summary
 
@@ -13,7 +13,7 @@ Last updated: December 12, 2026
 
 ## Who we are
 
-VibeShield publishes RLSClamp and is the data controller for the limited personal data described below.
+RLSClamp is the data controller for the limited personal data described below.
 
 Contact: hello.vibeshield@proton.me
 
@@ -27,7 +27,7 @@ Findings, fix migrations, pgTAP tests and Markdown/HTML reports are written only
 
 The MCP server runs as a local process. It returns findings to the MCP client that called it (for example Cursor, Windsurf or Claude Code). Findings can include file paths, table and policy names, and SQL excerpts.
 
-Your AI client may send that output to its model provider as part of your conversation. That transfer is controlled by your AI client and its provider, not by VibeShield. If this matters for your project, check your client's privacy settings before you use the MCP server.
+Your AI client may send that output to its model provider as part of your conversation. That transfer is controlled by your AI client and its provider, not by RLSClamp. If this matters for your project, check your client's privacy settings before you use the MCP server.
 
 ## Personal data we process
 
@@ -41,8 +41,8 @@ When you enter a Pro license key, the software sends HTTPS requests directly to 
 These requests contain only:
 
 - your license key
-- VibeShield's Polar organization ID (it identifies the product, not you)
-- a device label, so that you can tell your activations apart, and the activation ID that Polar returns
+- RLSClamp's Polar organization ID (it identifies the product, not you)
+- a fixed generic label ("RLSClamp (IDE)" — no hostname or device identifier) and the activation ID that Polar returns
 
 As with any HTTPS request, Polar also receives your IP address. No content from your workspace is ever included.
 
@@ -97,7 +97,7 @@ You can also complain to the data protection authority in the EU/EEA country whe
 
 ## Children
 
-VibeShield RLS is a developer tool and is not directed at children under 16.
+RLSClamp is a developer tool and is not directed at children under 16.
 
 ## Changes
 
