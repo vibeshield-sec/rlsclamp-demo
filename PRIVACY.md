@@ -1,19 +1,19 @@
 # Privacy Policy
 
-**VibeShield RLS**: VS Code / Open VSX extension and local MCP server
+**RLSClamp**: VS Code / Open VSX extension and local MCP server
 Publisher: VibeShield (`vibeshield-sec`)
 Last updated: December 12, 2026
 
 ## Summary
 
-- VibeShield RLS runs entirely on your machine. Your source code, SQL, `.env` files and scan results are never sent to us or to anyone else.
+- RLSClamp runs entirely on your machine. Your source code, SQL, `.env` files and scan results are never sent to us or to anyone else.
 - There is no telemetry, analytics, crash reporting or tracking.
 - The software makes only one kind of network request: optional Pro license activation and validation calls to Polar.sh.
 - Purchases are handled by Polar.sh as Merchant of Record.
 
 ## Who we are
 
-VibeShield publishes VibeShield RLS and is the data controller for the limited personal data described below.
+VibeShield publishes RLSClamp and is the data controller for the limited personal data described below.
 
 Contact: hello.vibeshield@proton.me
 
