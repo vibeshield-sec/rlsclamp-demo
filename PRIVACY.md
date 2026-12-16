@@ -2,7 +2,7 @@
 
 **RLSClamp**: VS Code / Open VSX extension and local MCP server
 Publisher: RLSClamp (vibeshield-sec)
-Last updated: December 14, 2026
+Last updated: December 16, 2026
 
 ## Summary
 
@@ -37,6 +37,8 @@ When you enter a Pro license key, the software sends HTTPS requests directly to 
 
 - `POST https://api.polar.sh/v1/customer-portal/license-keys/activate`
 - `POST https://api.polar.sh/v1/customer-portal/license-keys/validate`
+- `POST https://api.polar.sh/v1/customer-portal/license-keys/deactivate` (when you run `RLSClamp: Clear License` to release this machine's activation slot)
+
 
 These requests contain only:
 
@@ -83,7 +85,7 @@ Downloads, ratings, reviews and issues are processed by those platforms under th
 
 - **License and order records:** kept by Polar.sh for as long as the license exists and as long as tax law requires.
 - **Support emails:** deleted 24 months after the conversation ends, unless we need them longer for a legal claim.
-- **Local data:** stays on your device until you delete it or uninstall the extension. To free up a device activation, contact us.
+- - **Local data:** stays on your device until you delete it, run `RLSClamp: Clear License` (which also deactivates the device slot via Polar), or uninstall the extension.
 
 ## International transfers
 
